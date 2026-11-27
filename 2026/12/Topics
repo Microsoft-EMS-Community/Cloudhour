@@ -1,0 +1,32 @@
+1. Baseline Security Mode 2026 (GA, phased rollout)
+   Details: 24 new settings, each can first run in simulation mode. Requires the Global Administrator role.
+   Link: https://techcommunity.microsoft.com/blog/microsoft_365blog/ignite%e2%80%9926-spotlight-announcing-microsoft-baseline-security-mode-2026-general-ava/4572694
+
+2. Device code flow and device-code phishing (Defender detections, 17 November)
+   Free countermeasure: Conditional Access.
+   Link: https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-whats-new-in-microsoft-defender--sentinel/4569975
+
+3. Conditional Access policy plans (public preview)
+   Details: license requirement not confirmed. Preview, so no production advice.
+   Link: https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-policy-plans (not verified)
+
+4. Intune: CIS benchmark auditing (public preview, November 2026) and Windows Server in Intune (Insider preview)
+   Details: CIS auditing per device group, without changing device settings. 
+   Link: https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%e2%80%99s-new-in-microsoft-intune-at-microsoft-ignite/4570003
+
+5. Intune software compliance policy (public preview)
+   Details: Windows devices running unapproved software become non-compliant, and Conditional Access then blocks access. Identification via MSI product codes.
+   Link: https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%e2%80%99s-new-in-microsoft-intune-at-microsoft-ignite/4570003
+
+
+Small cherries:
+A. Topic: Vulnerability Remediation Agent (Intune + Defender)
+   Article: https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%e2%80%99s-new-in-microsoft-intune-at-microsoft-ignite/4570003
+   Details: status limited public preview. Links Defender vulnerability intelligence to Intune device and app data and builds automated patching playbooks from it.
+
+B. Topic: ClickFix detection and blocking in the browser
+   Article: https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-whats-new-in-microsoft-defender--sentinel/4569975
+
+C. Topic: Copilot DLP for unlabeled files and DLP for local agents (Purview)
+   Article: https://techcommunity.microsoft.com/blog/microsoft-security-blog/secure-the-data-that-fuels-ai-with-microsoft-purview/4573266
+   Details: public preview, January 2027. DLP can stop Copilot from using sensitive data, including in unlabeled files and in attachments and links. For local agents (e.g. Claude Code, GitHub CLI, GitHub Copilot tooling), sensitive content in prompts or tool calls can be blocked.
