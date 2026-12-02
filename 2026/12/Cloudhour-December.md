@@ -1,24 +1,8 @@
 # CloudHour - December 2026
 
-> [!WARNING]
-> **ACTION REQUIRED - CloudHour Moderators & Administrators**
->
-> Before each CloudHour session, ensure the
-> **agenda in the Discord event description is updated**
-> to reflect the topics listed in this document.
->
-> If topics are added, removed, or changed,
-> the Discord event information must also be updated
-> so attendees know what to expect.
->
-> **The GitHub agenda and Discord event description
-> should always remain aligned.**
-
----
-
 **Community:** Microsoft EMS Community
 **Session:** December 2026
-**Status:** Draft
+**Status:** Final
 
 > This document is the source of truth for
 > generating the monthly CloudHour presentation.
